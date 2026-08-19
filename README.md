@@ -82,7 +82,7 @@ Anyone can use this MCP server directly from GitHub **without cloning or local i
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/YOUR_GITHUB_USERNAME/mmi-mcp.git",
+        "git+https://github.com/Bhupendrajee07/MMI-MCP.git",
         "mmi-mcp"
       ],
       "env": {
@@ -103,7 +103,7 @@ Anyone can use this MCP server directly from GitHub **without cloning or local i
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/YOUR_GITHUB_USERNAME/mmi-mcp.git",
+        "git+https://github.com/Bhupendrajee07/MMI-MCP.git",
         "mmi-mcp"
       ],
       "env": {
